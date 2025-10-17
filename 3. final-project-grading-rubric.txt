@@ -1,0 +1,26 @@
+[80pts] Final Project
+    [50pts] Notebook and Data - Notebook must run free from errors and produce results that align to the results 
+            presented in the report in order to get any credit for the Notebook.
+        10pts - Original data sources or links to original data sources is submitted
+        5pts - Data must involve CSV or JSON files
+        5pts - Data meets minimum requirement of at least 1000 records
+        10pts - Program wrangles and organizes the data for analyses and visualization
+        5pts - Program uses DataFrames
+        5pts - Data analysis
+        10pts - Program creates visualizations based on the data using the visualization tools you learned in the course
+  [30pts] Report
+      [10pts] Introduction and Review of literature - The minimum number total of sources must be met 
+                across the entire report to get full credit for the review of literature.
+          5pts - The topic is clearly defined and explained. The topic is discussed within the context of current trends or research.
+          5pts - Review of literature provides explains major themes or trends surrounding the time based on research.
+      
+      [10pts] - Interpreted and presented data analysis correctly.
+          5pts - Findings are clearly explained and grounded in the data.
+          5pts - Findings are connected back to literature.
+      [10pts] - Editing
+          5pts - Report has been edited for spelling, grammar, organization, and readability. It includes in-text 
+                 citations and reference list following a consistent style (e.g., APA, IEEE, MLA, Chicago)
+          5pts - All required sections are included 
+
+----------------
+[20pts] Visual artifact shared in Discussion Forum
